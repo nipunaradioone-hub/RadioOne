@@ -32,7 +32,7 @@ const VALUE_TILES = [
   },
   {
     label: "Final ranking",
-    value: "0.9942",
+    value: "1.0",
     sub: "Near-perfect normalized composite score across all 6 evaluation metrics.",
   },
 ];
@@ -121,7 +121,7 @@ const RANKINGS = [
   {
     rank: 1,
     method: "RadioSynth",
-    score: 0.9942,
+    score: 1.0,
     desc: "Sharp, anatomically detailed, closest to real distribution.",
   },
   {
